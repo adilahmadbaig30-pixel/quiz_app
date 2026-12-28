@@ -1,0 +1,13 @@
+[
+  {
+    "question": "Python file ka extension kya hota hai?",
+    "options": [".java", ".py", ".txt", ".exe"],
+    "answer": ".py"
+  },
+  {
+    "question": "Class se kya banta hai?",
+    "options": ["Object", "Loop", "File", "Folder"],
+    "answer": "Object"
+  }
+]
+
