@@ -8,6 +8,67 @@
     "question": "Class se kya banta hai?",
     "options": ["Object", "Loop", "File", "Folder"],
     "answer": "Object"
+  },
+  {
+    "question": "Python me variable kaise define karte hai?",
+    "options": ["var x = 10", "x = 10", "int x = 10", "define x = 10"],
+    "answer": "x = 10"
+  },
+  {
+    "question": "Python me list kaise banate hai?",
+    "options": ["list = []", "list = {}", "list = ()", "list = <>"],
+    "answer": "list = []"
+  },
+  {
+    "question": "Python me function kaise define karte hai?",
+    "options": ["def function_name():", "function function_name():", "func function_name():", "define function_name():"],
+    "answer": "def function_name():"
+  },
+  {
+    "quastion": "Python me loop kaise banate hai?",
+    "options": ["for i in range(5):", "loop i in range(5):", "while i < 5:", "repeat i in range(5):"],
+    "answer": "for i in range(5):"
+  },
+  {
+    "question": "Python me string kaise banate hai?",
+    "options": ["string = ''", "string = []", "string = {}", "string = ()"],
+    "answer": "string = ''"
+  },
+  {
+    "question": "Python me dictionary kaise banate hai?",
+    "options": ["dict = {}", "dict = []", "dict = ()", "dict = <>"],
+    "answer": "dict = {}"
+  },
+  {
+    "question": "Python me comment kaise likhte hai?",
+    "options": ["# This is a comment", "// This is a comment", "<!-- This is a comment -->", "-- This is a comment"],
+    "answer": "# This is a comment"
+  },
+  {
+    "question": "Python me module kaise import karte hai?",
+    "options": ["import module_name", "#include <module_name>", "<module_name>", "@import module_name"],
+    "answer": "import module_name"
+  },
+ {
+   "question": "Python me exception handling kaise karte hai?",
+    "options": ["try: ... except: ...", "catch: ... finally: ...", "handle: ... error: ...", "if error: ... else: ..."],
+    "answer": "try: ... except: ..."
+  },
+  {
+    "question": "Python me file kaise read karte hai?",
+    "options": ["open('file.txt', 'r')", "read('file.txt')", "file.read('file.txt')", "open_file('file.txt')"],
+    "answer": "open('file.txt', 'r')"
+  },
+  {
+    "question": "Python me file kaise write karte hai?",
+    "options": ["open('file.txt', 'w')", "write('file.txt')", "file.write('file.txt')", "open_file('file.txt', 'w')"],
+    "answer": "open('file.txt', 'w')"
+  },
+  {
+    "question": "Python me list comprehension kya hota hai?",
+    "options": ["Ek concise way to create lists", "Ek way to create dictionaries", "Ek way to create tuples", "Ek way to create sets"],
+    "answer": "Ek concise way to create lists"
   }
+
 ]
 
